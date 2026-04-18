@@ -1,0 +1,26 @@
+[
+  {
+    "id": 7314268142,
+    "username": "farmon_creator",
+    "firstName": "Farmon",
+    "lastName": "Omonov",
+    "phone": "998771332474",
+    "createdAt": "2026-04-16T18:12:58.147Z",
+    "updatedAt": "2026-04-17T12:05:35.371Z",
+    "videoClickedAt": "2026-04-17T11:05:35.012Z",
+    "reminders": {
+      "pdfPrompt": {
+        "scheduledFor": "2026-04-17T11:15:35.013Z",
+        "sentAt": "2026-04-17T11:15:35.510Z"
+      },
+      "followup1h": {
+        "scheduledFor": "2026-04-17T12:05:35.013Z",
+        "sentAt": "2026-04-17T12:05:35.371Z"
+      },
+      "followup24h": {
+        "scheduledFor": "2026-04-18T11:05:35.013Z",
+        "sentAt": null
+      }
+    }
+  }
+]
